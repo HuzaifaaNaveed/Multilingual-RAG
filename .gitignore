@@ -1,0 +1,18 @@
+# Environment
+env/
+.env
+
+# Vector store (can be large)
+vector_store/
+
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
